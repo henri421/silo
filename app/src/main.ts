@@ -74,6 +74,7 @@ import {
   csvTremie,
   jsonResultat,
 } from './export';
+import { TYPE_XLSX, classeurDuCalcul, fichierExcel } from './excel';
 import { noteDuCalcul } from './note';
 import { textes } from './textes';
 import './style.css';
@@ -514,6 +515,11 @@ document.addEventListener('click', (evenement) => {
   } else if (action === 'exporter-synthese') telechargerCsv('synthese', csvSynthese(r));
   else if (action === 'exporter-json') {
     telecharger('silo-resultat.json', jsonResultat(r), 'application/json;charset=utf-8');
+  } else if (action === 'exporter-excel') {
+    const cartouche = cartoucheNote();
+    const classeur = classeurDuCalcul(r, PROFIL, annexeCourante, { titre: exige<HTMLElement>('header h1').textContent ?? 'silo', ...cartouche });
+    const f = fichierExcel(classeur, 'silo');
+    telecharger(f.nom, f.octets, TYPE_XLSX);
   } else if (action === 'exporter-note' || action === 'exporter-note-pdf') {
     const pdf = action === 'exporter-note-pdf';
     const noteCalc = noteDuCalcul(r, cartoucheNote(), PROFIL, annexeCourante);

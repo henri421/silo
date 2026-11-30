@@ -817,8 +817,96 @@ function causeExcentree(texte: string): string {
     );
 }
 
+/** Une grandeur du classeur qui se declinait par combinaison (C1, C2, C3). */
+const parCombinaison = (fr: string, en: string): Record<string, string> =>
+  Object.fromEntries(['C1', 'C2', 'C3'].map((c) => [`${fr} ${c}`, `${en} ${c}`]));
+
+/** Classeur Excel (`src/formules.ts`) : groupes, grandeurs et textes de donnees. */
+const CLASSEUR: Record<string, string> = {
+  // groupes
+  'Silo': 'Silo',
+  'Matériau': 'Material',
+  'Coefficients de l’annexe': 'Annex coefficients',
+  'Géométrie de la section': 'Section geometry',
+  'Propriétés caractéristiques du matériau': 'Characteristic properties of the material',
+  'Paramètres de Janssen par combinaison': 'Janssen parameters by combination',
+  'Talus du matériau (silo non élancé)': 'Material surcharge (squat silo)',
+  'Remplissage symétrique à la profondeur z': 'Symmetric filling at depth z',
+  'Vidange symétrique à la profondeur z': 'Symmetric discharge at depth z',
+  'Fond plat': 'Flat bottom',
+  'Transition du fond': 'Bottom transition',
+  // donnees
+  'Forme de la section': 'Section shape',
+  'Diamètre intérieur': 'Inner diameter',
+  'Grand côté intérieur': 'Inner long side',
+  'Petit côté intérieur': 'Inner short side',
+  'Hauteur de paroi verticale': 'Vertical wall height',
+  'Profondeur sous la surface équivalente': 'Depth below the equivalent surface',
+  'Élancement': 'Slenderness',
+  'Cas de vidange': 'Discharge case',
+  'Nature du fond': 'Type of bottom',
+  'Poids volumique de calcul': 'Design unit weight',
+  'Rapport de pression moyen': 'Mean lateral pressure ratio',
+  'Coefficient de variation de K': 'Variation coefficient of K',
+  'Catégorie de la paroi verticale': 'Vertical wall category',
+  'Coefficient de frottement moyen de la paroi': 'Mean wall friction coefficient',
+  'Coefficient de variation de μ': 'Variation coefficient of μ',
+  'Angle de talus naturel': 'Angle of repose',
+  'Pente de C_h en fonction de C_S': 'Slope of C_h against C_S',
+  'Pente de C_w en fonction de C_S': 'Slope of C_w against C_S',
+  'Coefficient de vidange C_h du silo élancé': 'Discharge factor C_h of the slender silo',
+  'Coefficient de vidange C_w du silo élancé': 'Discharge factor C_w of the slender silo',
+  'Coefficient C_b de la contrainte à la transition': 'Factor C_b of the stress at the transition',
+  // textes de donnees
+  'section circulaire': 'circular section',
+  'section rectangulaire': 'rectangular section',
+  'silo élancé': 'slender silo',
+  'silo intermédiaire': 'intermediate silo',
+  'silo peu élancé': 'squat silo',
+  'écoulement en cheminée': 'internal pipe flow',
+  'vidange par le haut': 'discharge from the top',
+  'vidange par l’orifice': 'discharge through the outlet',
+  'fond plat': 'flat bottom',
+  'fond en trémie': 'hopper bottom',
+  // calcul
+  'Aire de la section': 'Section area',
+  'Périmètre de la section': 'Section perimeter',
+  'Dimension caractéristique': 'Characteristic dimension',
+  'Élancement relatif': 'Relative slenderness',
+  'Rapport de pression supérieur': 'Upper lateral pressure ratio',
+  'Rapport de pression inférieur': 'Lower lateral pressure ratio',
+  'Coefficient de frottement supérieur': 'Upper friction coefficient',
+  'Coefficient de frottement inférieur': 'Lower friction coefficient',
+  ...parCombinaison('Profondeur de référence', 'Reference depth'),
+  ...parCombinaison('Pression horizontale de référence', 'Reference horizontal pressure'),
+  'Profondeur du contact le plus haut': 'Depth of the highest contact',
+  'Hauteur totale du talus': 'Total height of the surcharge',
+  ...parCombinaison('Exposant de la fonction de forme', 'Exponent of the shape function'),
+  ...parCombinaison('Fonction de Janssen', 'Janssen function'),
+  'Fonction de forme C1': 'Shape function C1',
+  'Fonction de forme C2': 'Shape function C2',
+  'Profondeur équivalente C2': 'Equivalent depth C2',
+  'Profondeur équivalente C3': 'Equivalent depth C3',
+  'Pression horizontale': 'Horizontal pressure',
+  'Frottement de paroi': 'Wall friction',
+  'Pression verticale': 'Vertical pressure',
+  'Effort vertical de paroi': 'Vertical wall load',
+  'Élancement de vidange': 'Discharge slenderness',
+  'Coefficient de vidange sur p_h': 'Discharge factor on p_h',
+  'Coefficient de vidange sur p_w': 'Discharge factor on p_w',
+  'Fonction de Janssen C3 à la transition': 'Janssen function C3 at the transition',
+  'Pression verticale à la transition, C3': 'Vertical pressure at the transition, C3',
+  'Profondeur équivalente C3 à la transition': 'Equivalent depth C3 at the transition',
+  'Pression verticale à la transition': 'Vertical pressure at the transition',
+  'Pression verticale sur le fond plat': 'Vertical pressure on the flat bottom',
+  'Pression du talus au sommet': 'Surcharge pressure at the top',
+  'Pression du talus au contact': 'Surcharge pressure at the contact',
+  'Facteur d’interpolation': 'Interpolation factor',
+};
+
 /** Phrases exactes du noyau, en anglais. */
 const EXACTES: Record<string, string> = {
+  ...CLASSEUR,
   'EN 1991-4, valeurs recommandées': 'EN 1991-4, recommended values',
   'valeurs caractéristiques, coefficients partiels non appliqués': 'characteristic values, partial factors not applied',
 

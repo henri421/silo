@@ -49,3 +49,4 @@ export {
 export { calculer } from './calcul';
 export { bandes, controleBandes } from './discretisation/bandes';
 export { cartePressions } from './discretisation/carte';
+export { classeurSilo } from './formules';
