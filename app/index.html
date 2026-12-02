@@ -41,27 +41,27 @@
         <form id="formulaire" autocomplete="off">
           <fieldset>
             <legend>Géométrie</legend>
-            <label><span>Forme du silo</span>
+            <label><span data-aide="forme">Forme du silo</span>
               <select data-champ="forme">
                 <option value="rectangulaire">rectangulaire</option>
                 <option value="circulaire">circulaire</option>
               </select>
             </label>
             <div class="groupe" data-groupe="circulaire">
-              <label><span>Diamètre intérieur d (m)</span><input type="text" inputmode="decimal" data-champ="d" /></label>
-              <label><span>Épaisseur de paroi t (m)</span><input type="text" inputmode="decimal" data-champ="t" /></label>
+              <label><span data-aide="d">Diamètre intérieur d (m)</span><input type="text" inputmode="decimal" data-champ="d" /></label>
+              <label><span data-aide="t">Épaisseur de paroi t (m)</span><input type="text" inputmode="decimal" data-champ="t" /></label>
             </div>
             <div class="groupe" data-groupe="rectangulaire">
-              <label><span>Grand côté intérieur a (m)</span><input type="text" inputmode="decimal" data-champ="a" /></label>
-              <label><span>Petit côté intérieur b (m)</span><input type="text" inputmode="decimal" data-champ="b" /></label>
+              <label><span data-aide="a">Grand côté intérieur a (m)</span><input type="text" inputmode="decimal" data-champ="a" /></label>
+              <label><span data-aide="b">Petit côté intérieur b (m)</span><input type="text" inputmode="decimal" data-champ="b" /></label>
             </div>
-            <label><span>Hauteur de paroi verticale h<sub>c</sub> (m)</span><input type="text" inputmode="decimal" data-champ="hc" /></label>
-            <label><span>Cote de la transition Z (m)</span><input type="text" inputmode="decimal" data-champ="Z_transition" /></label>
+            <label><span data-aide="hc">Hauteur de paroi verticale h<sub>c</sub> (m)</span><input type="text" inputmode="decimal" data-champ="hc" /></label>
+            <label><span data-aide="Z_transition">Cote de la transition Z (m)</span><input type="text" inputmode="decimal" data-champ="Z_transition" /></label>
           </fieldset>
 
           <fieldset>
             <legend>Fond</legend>
-            <label><span>Type de fond</span>
+            <label><span data-aide="fond">Type de fond</span>
               <select data-champ="fond">
                 <option value="plat">plat</option>
                 <option value="conique">trémie conique</option>
@@ -71,13 +71,13 @@
               </select>
             </label>
             <div class="groupe" data-groupe="tremie">
-              <label><span>Demi-angle d'ouverture &beta; (&deg;)</span><input type="text" inputmode="decimal" data-champ="beta" /></label>
+              <label><span data-aide="beta">Demi-angle d'ouverture &beta; (&deg;)</span><input type="text" inputmode="decimal" data-champ="beta" /></label>
             </div>
           </fieldset>
 
           <fieldset>
             <legend>Matériau</legend>
-            <label><span>Matériau</span>
+            <label><span data-aide="materiau">Matériau</span>
               <select data-champ="materiau">
                 <option value="sable">Sable, tableau E.1</option>
                 <option value="defaut">Matériau par défaut, tableau E.1</option>
@@ -85,40 +85,40 @@
               </select>
             </label>
             <div class="groupe" data-groupe="materiau-saisi">
-              <label><span>Poids volumique inférieur &gamma;<sub>l</sub> (kN/m&sup3;)</span><input type="text" inputmode="decimal" data-champ="gamma_l" /></label>
-              <label><span>Poids volumique supérieur &gamma;<sub>u</sub> (kN/m&sup3;)</span><input type="text" inputmode="decimal" data-champ="gamma_u" /></label>
-              <label><span>Angle de talus naturel &phi;<sub>r</sub> (&deg;)</span><input type="text" inputmode="decimal" data-champ="phi_r" /></label>
-              <label><span>Angle de frottement interne moyen &phi;<sub>im</sub> (&deg;)</span><input type="text" inputmode="decimal" data-champ="phi_im" /></label>
-              <label><span>Facteur de conversion a<sub>&phi;</sub> (-)</span><input type="text" inputmode="decimal" data-champ="a_phi" /></label>
-              <label><span>Rapport de pression latéral moyen K<sub>m</sub> (-)</span><input type="text" inputmode="decimal" data-champ="K_m" /></label>
-              <label><span>Facteur de conversion a<sub>K</sub> (-)</span><input type="text" inputmode="decimal" data-champ="a_K" /></label>
-              <label><span>Frottement moyen &mu;<sub>m</sub>, paroi D1 (-)</span><input type="text" inputmode="decimal" data-champ="mu_D1" /></label>
-              <label><span>Frottement moyen &mu;<sub>m</sub>, paroi D2 (-)</span><input type="text" inputmode="decimal" data-champ="mu_D2" /></label>
-              <label><span>Frottement moyen &mu;<sub>m</sub>, paroi D3 (-)</span><input type="text" inputmode="decimal" data-champ="mu_D3" /></label>
-              <label><span>Facteur de conversion a<sub>&mu;</sub> (-)</span><input type="text" inputmode="decimal" data-champ="a_mu" /></label>
-              <label><span>Coefficient de référence de l&#39;action localisée C<sub>op</sub> (-)</span><input type="text" inputmode="decimal" data-champ="C_op" /></label>
+              <label><span data-aide="gamma_l">Poids volumique inférieur &gamma;<sub>l</sub> (kN/m&sup3;)</span><input type="text" inputmode="decimal" data-champ="gamma_l" /></label>
+              <label><span data-aide="gamma_u">Poids volumique supérieur &gamma;<sub>u</sub> (kN/m&sup3;)</span><input type="text" inputmode="decimal" data-champ="gamma_u" /></label>
+              <label><span data-aide="phi_r">Angle de talus naturel &phi;<sub>r</sub> (&deg;)</span><input type="text" inputmode="decimal" data-champ="phi_r" /></label>
+              <label><span data-aide="phi_im">Angle de frottement interne moyen &phi;<sub>im</sub> (&deg;)</span><input type="text" inputmode="decimal" data-champ="phi_im" /></label>
+              <label><span data-aide="a_phi">Facteur de conversion a<sub>&phi;</sub> (-)</span><input type="text" inputmode="decimal" data-champ="a_phi" /></label>
+              <label><span data-aide="K_m">Rapport de pression latéral moyen K<sub>m</sub> (-)</span><input type="text" inputmode="decimal" data-champ="K_m" /></label>
+              <label><span data-aide="a_K">Facteur de conversion a<sub>K</sub> (-)</span><input type="text" inputmode="decimal" data-champ="a_K" /></label>
+              <label><span data-aide="mu_D1">Frottement moyen &mu;<sub>m</sub>, paroi D1 (-)</span><input type="text" inputmode="decimal" data-champ="mu_D1" /></label>
+              <label><span data-aide="mu_D2">Frottement moyen &mu;<sub>m</sub>, paroi D2 (-)</span><input type="text" inputmode="decimal" data-champ="mu_D2" /></label>
+              <label><span data-aide="mu_D3">Frottement moyen &mu;<sub>m</sub>, paroi D3 (-)</span><input type="text" inputmode="decimal" data-champ="mu_D3" /></label>
+              <label><span data-aide="a_mu">Facteur de conversion a<sub>&mu;</sub> (-)</span><input type="text" inputmode="decimal" data-champ="a_mu" /></label>
+              <label><span data-aide="C_op">Coefficient de référence de l&#39;action localisée C<sub>op</sub> (-)</span><input type="text" inputmode="decimal" data-champ="C_op" /></label>
             </div>
           </fieldset>
 
           <fieldset>
             <legend>Parois</legend>
-            <label><span>Catégorie de paroi verticale</span>
+            <label><span data-aide="paroi_verticale">Catégorie de paroi verticale</span>
               <select data-champ="paroi_verticale">
                 <option value="D1">D1</option>
                 <option value="D2">D2</option>
                 <option value="D3">D3</option>
               </select>
             </label>
-            <label><span>Catégorie de paroi de trémie</span>
+            <label><span data-aide="paroi_tremie">Catégorie de paroi de trémie</span>
               <select data-champ="paroi_tremie">
                 <option value="D1">D1</option>
                 <option value="D2">D2</option>
                 <option value="D3">D3</option>
               </select>
             </label>
-            <label class="case"><input type="checkbox" data-champ="faiblement_cohesif" /><span>matériau faiblement cohésif (sable sec)</span></label>
-            <label class="case"><input type="checkbox" data-champ="engrainement" /><span>engrènement mécanique du matériau</span></label>
-            <label><span>Assemblage d'une paroi mince</span>
+            <label class="case"><input type="checkbox" data-champ="faiblement_cohesif" /><span data-aide="faiblement_cohesif">matériau faiblement cohésif (sable sec)</span></label>
+            <label class="case"><input type="checkbox" data-champ="engrainement" /><span data-aide="engrainement">engrènement mécanique du matériau</span></label>
+            <label><span data-aide="assemblage">Assemblage d'une paroi mince</span>
               <select data-champ="assemblage">
                 <option value="soude">soudé</option>
                 <option value="boulonne">boulonné</option>
@@ -128,13 +128,13 @@
 
           <fieldset>
             <legend>Exploitation</legend>
-            <label><span>Excentrement au remplissage e<sub>f</sub> (m)</span><input type="text" inputmode="decimal" data-champ="e_f" /></label>
-            <label><span>Excentrement silo plein e<sub>t</sub> (m), vide = e<sub>f</sub></span><input type="text" inputmode="decimal" data-champ="e_t" placeholder="vide = ef" /></label>
-            <label><span>Excentrement de l'orifice e<sub>o</sub> (m)</span><input type="text" inputmode="decimal" data-champ="e_o" /></label>
-            <label class="case"><input type="checkbox" data-champ="vidange_haut" /><span>vidange par le haut</span></label>
-            <label class="case"><input type="checkbox" data-champ="cheminee" /><span>écoulement en cheminée interne garanti</span></label>
-            <label class="case"><input type="checkbox" data-champ="forme_maintenue" /><span>forme maintenue en tête et en pied</span></label>
-            <label><span>Classe imposée, vide = aucune</span>
+            <label><span data-aide="e_f">Excentrement au remplissage e<sub>f</sub> (m)</span><input type="text" inputmode="decimal" data-champ="e_f" /></label>
+            <label><span data-aide="e_t">Excentrement silo plein e<sub>t</sub> (m), vide = e<sub>f</sub></span><input type="text" inputmode="decimal" data-champ="e_t" placeholder="vide = ef" /></label>
+            <label><span data-aide="e_o">Excentrement de l'orifice e<sub>o</sub> (m)</span><input type="text" inputmode="decimal" data-champ="e_o" /></label>
+            <label class="case"><input type="checkbox" data-champ="vidange_haut" /><span data-aide="vidange_haut">vidange par le haut</span></label>
+            <label class="case"><input type="checkbox" data-champ="cheminee" /><span data-aide="cheminee">écoulement en cheminée interne garanti</span></label>
+            <label class="case"><input type="checkbox" data-champ="forme_maintenue" /><span data-aide="forme_maintenue">forme maintenue en tête et en pied</span></label>
+            <label><span data-aide="classe_imposee">Classe imposée, vide = aucune</span>
               <select data-champ="classe_imposee">
                 <option value="">aucune</option>
                 <option value="1">classe 1</option>
@@ -142,7 +142,7 @@
                 <option value="3">classe 3</option>
               </select>
             </label>
-            <label><span>Méthode localisée, silo circulaire de classe 2</span>
+            <label><span data-aide="methode_localisee">Méthode localisée, silo circulaire de classe 2</span>
               <select data-champ="methode_localisee">
                 <option value="action-localisee">action localisée</option>
                 <option value="majoration-uniforme">majoration uniforme</option>
@@ -152,35 +152,35 @@
 
           <fieldset class="annexe" aria-labelledby="titre-annexe">
             <p class="titre-bloc" id="titre-annexe">Annexe nationale et coefficients</p>
-            <label><span>Annexe nationale</span>
+            <label><span data-aide="annexe">Annexe nationale</span>
               <select data-champ="annexe"></select>
             </label>
             <p class="avertissement" data-role="bandeau-annexe" hidden></p>
-            <label><span>C<sub>1</sub>, capacité de la classe 1 (t), tableau 2.1</span><input type="text" inputmode="decimal" data-champ="coef_capaciteClasse1" /></label>
-            <label><span>C<sub>3</sub>, capacité au-delà de laquelle la classe 3 s’applique (t), tableau 2.1</span><input type="text" inputmode="decimal" data-champ="coef_capaciteClasse3" /></label>
-            <label><span>C<sub>e</sub>, capacité au-delà de laquelle l’excentrement mène à la classe 3 (t), tableau 2.1</span><input type="text" inputmode="decimal" data-champ="coef_capaciteExcentrement" /></label>
-            <label><span>e/d<sub>c</sub>, excentrement relatif déclenchant la classe 3 (-), tableau 2.1</span><input type="text" inputmode="decimal" data-champ="coef_excentrementClasse3" /></label>
-            <label><span>C<sub>h</sub>, silo élancé (-), éq. 5.21</span><input type="text" inputmode="decimal" data-champ="coef_C_h_elance" /></label>
-            <label><span>C<sub>w</sub>, silo élancé (-), éq. 5.22</span><input type="text" inputmode="decimal" data-champ="coef_C_w_elance" /></label>
-            <label><span>C<sub>h</sub>, pente, silo intermédiaire (-), éq. 5.85</span><input type="text" inputmode="decimal" data-champ="coef_C_h_pente" /></label>
-            <label><span>C<sub>w</sub>, pente, silo intermédiaire (-), éq. 5.86</span><input type="text" inputmode="decimal" data-champ="coef_C_w_pente" /></label>
-            <label><span>b, coefficient de la trémie (-), éq. 6.17</span><input type="text" inputmode="decimal" data-champ="coef_b_tremie" /></label>
-            <label><span>C<sub>b</sub>, classe 2 ou 3 (-), 6.1.2(4)</span><input type="text" inputmode="decimal" data-champ="coef_C_b" /></label>
-            <label><span>C<sub>b</sub> majoré, matériau cohésif ou à engrènement (-), 6.1.2(5) et (6)</span><input type="text" inputmode="decimal" data-champ="coef_C_b_majore" /></label>
-            <label><span>θ<sub>c</sub>, angle de la zone d’écoulement (°), 5.2.4.2</span><input type="text" inputmode="decimal" data-champ="coef_theta_c" /></label>
-            <label><span>e/d<sub>c</sub>, vidange à grand excentrement (-), 5.2.4.1(2)</span><input type="text" inputmode="decimal" data-champ="coef_excentrementGrand" /></label>
-            <label><span>h<sub>c</sub>/d<sub>c</sub>, élancement déclenchant e<sub>f</sub> (-), 5.2.4.1(2)</span><input type="text" inputmode="decimal" data-champ="coef_elancementExcentrementRemplissage" /></label>
-            <label><span>d<sub>c</sub>/t, rapport au-delà duquel la paroi est mince (-), 5.2.1.4(1)</span><input type="text" inputmode="decimal" data-champ="coef_minceurParoi" /></label>
-            <label><span>e<sub>o</sub>/d<sub>c</sub>, silo peu élancé (-), 5.3.2.2(4)</span><input type="text" inputmode="decimal" data-champ="coef_excentrementPeuElance" /></label>
-            <label><span>k<sub>1</sub>, rayon relatif du canal (-), 5.52</span><input type="text" inputmode="decimal" data-champ="coef_k1_canal" /></label>
-            <label><span>k<sub>2</sub>, rayon relatif du canal (-), 5.53</span><input type="text" inputmode="decimal" data-champ="coef_k2_canal" /></label>
-            <label><span>k<sub>3</sub>, rayon relatif du canal (-), 5.54</span><input type="text" inputmode="decimal" data-champ="coef_k3_canal" /></label>
+            <label><span data-aide="coef_capaciteClasse1">C<sub>1</sub>, capacité de la classe 1 (t), tableau 2.1</span><input type="text" inputmode="decimal" data-champ="coef_capaciteClasse1" /></label>
+            <label><span data-aide="coef_capaciteClasse3">C<sub>3</sub>, capacité au-delà de laquelle la classe 3 s’applique (t), tableau 2.1</span><input type="text" inputmode="decimal" data-champ="coef_capaciteClasse3" /></label>
+            <label><span data-aide="coef_capaciteExcentrement">C<sub>e</sub>, capacité au-delà de laquelle l’excentrement mène à la classe 3 (t), tableau 2.1</span><input type="text" inputmode="decimal" data-champ="coef_capaciteExcentrement" /></label>
+            <label><span data-aide="coef_excentrementClasse3">e/d<sub>c</sub>, excentrement relatif déclenchant la classe 3 (-), tableau 2.1</span><input type="text" inputmode="decimal" data-champ="coef_excentrementClasse3" /></label>
+            <label><span data-aide="coef_C_h_elance">C<sub>h</sub>, silo élancé (-), éq. 5.21</span><input type="text" inputmode="decimal" data-champ="coef_C_h_elance" /></label>
+            <label><span data-aide="coef_C_w_elance">C<sub>w</sub>, silo élancé (-), éq. 5.22</span><input type="text" inputmode="decimal" data-champ="coef_C_w_elance" /></label>
+            <label><span data-aide="coef_C_h_pente">C<sub>h</sub>, pente, silo intermédiaire (-), éq. 5.85</span><input type="text" inputmode="decimal" data-champ="coef_C_h_pente" /></label>
+            <label><span data-aide="coef_C_w_pente">C<sub>w</sub>, pente, silo intermédiaire (-), éq. 5.86</span><input type="text" inputmode="decimal" data-champ="coef_C_w_pente" /></label>
+            <label><span data-aide="coef_b_tremie">b, coefficient de la trémie (-), éq. 6.17</span><input type="text" inputmode="decimal" data-champ="coef_b_tremie" /></label>
+            <label><span data-aide="coef_C_b">C<sub>b</sub>, classe 2 ou 3 (-), 6.1.2(4)</span><input type="text" inputmode="decimal" data-champ="coef_C_b" /></label>
+            <label><span data-aide="coef_C_b_majore">C<sub>b</sub> majoré, matériau cohésif ou à engrènement (-), 6.1.2(5) et (6)</span><input type="text" inputmode="decimal" data-champ="coef_C_b_majore" /></label>
+            <label><span data-aide="coef_theta_c">θ<sub>c</sub>, angle de la zone d’écoulement (°), 5.2.4.2</span><input type="text" inputmode="decimal" data-champ="coef_theta_c" /></label>
+            <label><span data-aide="coef_excentrementGrand">e/d<sub>c</sub>, vidange à grand excentrement (-), 5.2.4.1(2)</span><input type="text" inputmode="decimal" data-champ="coef_excentrementGrand" /></label>
+            <label><span data-aide="coef_elancementExcentrementRemplissage">h<sub>c</sub>/d<sub>c</sub>, élancement déclenchant e<sub>f</sub> (-), 5.2.4.1(2)</span><input type="text" inputmode="decimal" data-champ="coef_elancementExcentrementRemplissage" /></label>
+            <label><span data-aide="coef_minceurParoi">d<sub>c</sub>/t, rapport au-delà duquel la paroi est mince (-), 5.2.1.4(1)</span><input type="text" inputmode="decimal" data-champ="coef_minceurParoi" /></label>
+            <label><span data-aide="coef_excentrementPeuElance">e<sub>o</sub>/d<sub>c</sub>, silo peu élancé (-), 5.3.2.2(4)</span><input type="text" inputmode="decimal" data-champ="coef_excentrementPeuElance" /></label>
+            <label><span data-aide="coef_k1_canal">k<sub>1</sub>, rayon relatif du canal (-), 5.52</span><input type="text" inputmode="decimal" data-champ="coef_k1_canal" /></label>
+            <label><span data-aide="coef_k2_canal">k<sub>2</sub>, rayon relatif du canal (-), 5.53</span><input type="text" inputmode="decimal" data-champ="coef_k2_canal" /></label>
+            <label><span data-aide="coef_k3_canal">k<sub>3</sub>, rayon relatif du canal (-), 5.54</span><input type="text" inputmode="decimal" data-champ="coef_k3_canal" /></label>
           </fieldset>
 
           <fieldset>
             <legend>Discrétisation</legend>
-            <label><span>Hauteur des bandes &Delta;z (m)</span><input type="text" inputmode="decimal" data-champ="dz" /></label>
-            <label><span>Points des profils, au moins 101</span><input type="text" inputmode="decimal" data-champ="points" /></label>
+            <label><span data-aide="dz">Hauteur des bandes &Delta;z (m)</span><input type="text" inputmode="decimal" data-champ="dz" /></label>
+            <label><span data-aide="points">Points des profils, au moins 101</span><input type="text" inputmode="decimal" data-champ="points" /></label>
           </fieldset>
         </form>
         <p data-role="erreur" class="erreur" role="alert" hidden></p>
